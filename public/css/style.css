@@ -1,0 +1,200 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+            rgba(0,0,0,.45),
+            rgba(0,0,0,.45)
+        ),
+        url("/assets/images/foto-pn.webp");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Container utama */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+}
+
+/* Logo di pojok kanan atas */
+.logo-container {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+/* Judul aplikasi */
+.app-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Wrapper form login */
+.form-wrapper {
+    width: 100%;
+    padding: 20px;
+    background: rgba(64, 64, 64, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Form login */
+.login-form {
+    width: 100%;
+    padding: 20px;
+}
+
+.register-form {
+    width: 100%;
+    padding: 20px;
+}
+
+.register-title {
+    font-size: 30px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Judul login */
+.login-title {
+    font-size: 30px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Input box */
+.input-box {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border-radius: 25px;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.input-box input:focus {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Ikon input */
+.input-box i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Remember me & forgot password */
+.remember-forgot-box {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.remember-forgot-box input {
+    accent-color: white;
+}
+
+.remember-forgot-box a {
+    color: white;
+    text-decoration: none;
+}
+
+.remember-forgot-box a:hover {
+    text-decoration: underline;
+}
+
+/* Tombol login */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #2F9CF4;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.login-btn:hover {
+    background: #1A7DC2;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #2F9CF4;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.register-btn:hover {
+    background: #1A7DC2;
+}
+/* Register link */
+.register {
+    font-size: 14px;
+    color: white;
+    margin-top: 10px;
+}
+
+.register a {
+    color: #2F9CF4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
